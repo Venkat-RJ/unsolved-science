@@ -103,6 +103,9 @@ jobs:
       - name: Verified solved count and unverified-claim accounting (audit #2)
         run: python tests/test_verified_solved_count.py
 
+      - name: Flag-only /verified review queue and Sample A triage schema (audit #9)
+        run: python tests/test_review_queue.py
+
       - name: Empirical / wet-lab track (prediction cards, lab confirmations, backwards compatibility, UI hooks)
         run: python tests/test_empirical_track.py
 
