@@ -10,6 +10,8 @@ In particular, if P contains an arithmetic progression of m points, take L=m−1
 
 The conclusion counts distances anywhere in P. The proof does not require the distances to belong to the progression in both cases of the argument.
 
+The [companion proof for arbitrary collinear points](SupportingLine.md) removes the spacing assumption at a different size threshold and uses a published incidence bound. Both notes were developed with AI assistance.
+
 ## A count independent of the location of the centers
 
 Consider any real conic
